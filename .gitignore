@@ -1,0 +1,5 @@
+.env
+__pycache__/
+users_data.json
+*.xlsx
+flask
