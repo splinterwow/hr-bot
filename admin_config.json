@@ -1,0 +1,16 @@
+{
+  "positions": {
+    "sales": "Sotuv menejeri",
+    "smm": "SMM mutaxassisi",
+    "copywriter": "Kopirayter",
+    "volunteer": "Valantyor"
+  },
+  "voice_messages": {
+    "AwACAgIAAxkBAAIFxmkEUe8g3OGki3QFIWCHs-d2vUtDAALGhwACLUAoSOkvd5h-fxJ6NgQ": {
+      "question_id": 8,
+      "question_label": "Oilaviy ahvoli (ovozli)",
+      "user_id": 6847000676,
+      "added_at": "2025-10-31T11:06:46.924574"
+    }
+  }
+}

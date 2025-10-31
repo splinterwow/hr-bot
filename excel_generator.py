@@ -6,9 +6,7 @@ import os
 from questions import QUESTIONS
 
 def create_excel_file(user_data):
-    """
-    Foydalanuvchi ma'lumotlaridan Excel fayl yaratish
-    """
+    """Foydalanuvchi ma'lumotlaridan Excel fayl yaratish"""
     wb = Workbook()
     ws = wb.active
     ws.title = "Ariza"
@@ -48,7 +46,6 @@ def create_excel_file(user_data):
             cell = ws[f'B{row}']
             
             if isinstance(value, str) and (value.startswith('http://') or value.startswith('https://')):
-                # Telegram link bo'lsa, display text va hyperlink qo'shish
                 if 't.me' in value:
                     cell.value = '🔗 Telegram xabar'
                     cell.hyperlink = value

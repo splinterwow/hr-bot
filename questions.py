@@ -1,4 +1,3 @@
-# 19 ta yangi savol ro'yxati
 QUESTIONS = [
     {
         'id': 1,
@@ -10,7 +9,7 @@ QUESTIONS = [
     },
     {
         'id': 2,
-        'type': 'contact',
+        'type': 'phone',
         'question': 'Telefon raqamingizni yuboring:',
         'label': 'Telefon raqam',
         'key': 'phone',
@@ -34,11 +33,11 @@ QUESTIONS = [
     {
         'id': 5,
         'type': 'buttons',
-        'question': 'Ma\'lumotingiz:',
-        'label': 'Ma\'lumot',
+        'question': 'Ta\'limingiz:',
+        'label': 'Ta\'lim darajasi',
         'key': 'education',
         'options': [
-            ['Oliy', 'O\'rta maxsus', 'Maktab o\'quvchisi']
+            ['Oliy', 'O\'rta', 'O\'rta maxsus']
         ]
     },
     {
@@ -62,7 +61,7 @@ QUESTIONS = [
         'id': 8,
         'type': 'voice',
         'question': 'Golosovoy xabar yuboring (Oila a\'zolaringiz ota-onangiz, juftingiz va farzandlaringiz haqida ularni ismlari nima ish bilan mashg\'ulligi haqida):',
-        'label': 'Oilaviy ahvoli',
+        'label': 'Oilaviy ahvoli (ovozli)',
         'key': 'voice_family'
     },
     {
@@ -76,7 +75,7 @@ QUESTIONS = [
         'id': 10,
         'type': 'buttons',
         'question': 'Oxirgi ish joyingizdan siz haqingizda surishtirishimizga rozimisiz?',
-        'label': 'Rus tili darajasi',
+        'label': 'Tavsiya xati',
         'key': 'reference_consent',
         'options': [
             ['Ha', 'Yo\'q']
