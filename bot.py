@@ -321,8 +321,9 @@ async def position_callback(update: Update, context: ContextTypes.DEFAULT_TYPE):
     user_sessions[user_id]['data']['position'] = positions.get(position_key, "Noma'lum")
     
     await query.edit_message_text(
-        f"Tanlangan lavozim: {positions.get(position_key, 'Noma\'lum')}\n\nEndi sizga bir nechta savol beramiz."
+        f"Tanlangan lavozim: {positions.get(position_key, 'Nomalum')}\n\nEndi sizga bir nechta savol beramiz."
     )
+
     
     await ask_question(update, context, user_id)
 
